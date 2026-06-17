@@ -1,0 +1,21 @@
+======================================================================
+                  CONCEPTOS FUNDAMENTALES DE GIT
+======================================================================
+
+* Repositorio:
+  Es la estructura de almacenamiento donde se hospedan todos los archivos,
+  directorios y, fundamentalmente, el historial completo de cambios de un proyecto.
+  Funciona como una base de datos que permite registrar cronológicamente la evolución
+  del código de forma organizada, facilitando la colaboración en equipo.
+
+* Commit:
+  Consiste en una confirmación o instantánea que captura el estado exacto de los
+  archivos del proyecto en un momento específico del tiempo. Cada commit funciona 
+  como un punto de restauración seguro en el historial, el cual va acompañado de un
+  mensaje descriptivo que explica de forma clara qué cambios se implementaron.
+
+* Push:
+  Es la operación que se encarga de transferir y sincronizar todos los commits y el
+  historial guardado de forma local (en la computadora o Codespaces) hacia el servidor.
+  Esta acción actualiza directamente el repositorio remoto en plataformas como GitHub,
+  permitiendo que otros desarrolladores tengan acceso a las últimas modificaciones.

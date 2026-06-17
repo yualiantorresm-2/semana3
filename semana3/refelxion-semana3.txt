@@ -1,0 +1,9 @@
+El uso de sistemas de control de versiones como Git es un estándar crítico en la industria del software moderno.
+Mantener un registro de cambios detallado actúa como una bitácora que documenta de forma exacta la evolución del código.
+Esta trazabilidad permite identificar con rapidez el origen de cualquier error o regresión en el sistema.
+Al conocer con precisión qué línea se modificó y quién lo hizo, el proceso de depuración se vuelve mucho más ágil.
+Asimismo, Git funciona como un respaldo de seguridad que permite revertir el código a estados previos estables ante fallos graves.
+En entornos colaborativos, esta herramienta previene que los desarrolladores sobreescriban accidentalmente el trabajo ajeno.
+La gestión mediante confirmaciones organizadas facilita enormemente la integración continua de nuevas funcionalidades.
+De este modo, se reduce drásticamente el caos operativo y se elimina la necesidad de duplicar carpetas manualmente.
+En conclusión, el historial de Git garantiza la integridad, transparencia y sostenibilidad a largo plazo de los proyectos.
